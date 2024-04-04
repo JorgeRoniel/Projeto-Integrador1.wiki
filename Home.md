@@ -1,3 +1,0 @@
-# Divisão de Tarefas
-
-#
