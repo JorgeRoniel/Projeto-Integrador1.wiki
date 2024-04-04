@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/JorgeRoniel/Projeto-Integrador1/main/Diagrama%20de%20ER.jpg)
